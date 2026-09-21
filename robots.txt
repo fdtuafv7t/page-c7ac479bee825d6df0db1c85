@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://16r80.cn/sitemap.xml
